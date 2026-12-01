@@ -1,0 +1,219 @@
+[
+  {
+    "target_id": "https://github.com/snyk-labs/java-goof",
+    "target_type": "github",
+    "source_name": "capstone_demo_set",
+    "notes": "Java back-office service (log4j 2.14.1)",
+    "active": 1
+  },
+  {
+    "target_id": "https://github.com/snyk-labs/nodejs-goof",
+    "target_type": "github",
+    "source_name": "capstone_demo_set",
+    "notes": "Node.js customer web app",
+    "active": 1
+  },
+  {
+    "target_id": "https://github.com/OWASP/NodeGoat",
+    "target_type": "github",
+    "source_name": "capstone_demo_set",
+    "notes": "Node.js employee benefits portal",
+    "active": 1
+  },
+  {
+    "target_id": "https://github.com/snoopysecurity/dvws-node",
+    "target_type": "github",
+    "source_name": "capstone_demo_set",
+    "notes": "Node.js web services backend",
+    "active": 1
+  },
+  {
+    "target_id": "https://github.com/we45/Vulnerable-Flask-App",
+    "target_type": "github",
+    "source_name": "capstone_demo_set",
+    "notes": "Python Flask customer API",
+    "active": 1
+  },
+  {
+    "target_id": "https://github.com/anxolerd/dvpwa",
+    "target_type": "github",
+    "source_name": "capstone_demo_set",
+    "notes": "Python aiohttp web app",
+    "active": 1
+  },
+  {
+    "target_id": "https://github.com/adeyosemanputra/pygoat",
+    "target_type": "github",
+    "source_name": "capstone_demo_set",
+    "notes": "Python Django training platform",
+    "active": 1
+  },
+  {
+    "target_id": "https://github.com/dolevf/Damn-Vulnerable-GraphQL-Application",
+    "target_type": "github",
+    "source_name": "capstone_demo_set",
+    "notes": "Python GraphQL API",
+    "active": 1
+  },
+  {
+    "target_id": "https://github.com/erev0s/VAmPI",
+    "target_type": "github",
+    "source_name": "capstone_demo_set",
+    "notes": "Python REST API (users and books)",
+    "active": 1
+  },
+  {
+    "target_id": "https://github.com/prometheus/node_exporter",
+    "target_type": "github",
+    "source_name": "maplewood_goods",
+    "notes": "Maplewood Goods: server metrics collector",
+    "active": 1
+  },
+  {
+    "target_id": "https://github.com/keycloak/keycloak",
+    "target_type": "github",
+    "source_name": "maplewood_goods",
+    "notes": "Maplewood Goods: single sign-on and identity provider",
+    "active": 1
+  },
+  {
+    "target_id": "https://github.com/metabase/metabase",
+    "target_type": "github",
+    "source_name": "maplewood_goods",
+    "notes": "Maplewood Goods: sales and order dashboards",
+    "active": 1
+  },
+  {
+    "target_id": "https://github.com/saleor/saleor",
+    "target_type": "github",
+    "source_name": "maplewood_goods",
+    "notes": "Maplewood Goods: commerce backend (products orders customers)",
+    "active": 1
+  },
+  {
+    "target_id": "https://github.com/saleor/saleor-dashboard",
+    "target_type": "github",
+    "source_name": "maplewood_goods",
+    "notes": "Maplewood Goods: staff admin dashboard",
+    "active": 1
+  },
+  {
+    "target_id": "https://github.com/saleor/storefront",
+    "target_type": "github",
+    "source_name": "maplewood_goods",
+    "notes": "Maplewood Goods: public online store",
+    "active": 1
+  },
+  {
+    "target_id": "https://github.com/meilisearch/meilisearch",
+    "target_type": "github",
+    "source_name": "maplewood_goods",
+    "notes": "Maplewood Goods: product search engine",
+    "active": 1
+  },
+  {
+    "target_id": "https://github.com/n8n-io/n8n",
+    "target_type": "github",
+    "source_name": "maplewood_goods",
+    "notes": "Maplewood Goods: order workflow automation",
+    "active": 1
+  },
+  {
+    "target_id": "https://github.com/prometheus-community/postgres_exporter",
+    "target_type": "github",
+    "source_name": "maplewood_goods",
+    "notes": "Maplewood Goods: database metrics collector",
+    "active": 1
+  },
+  {
+    "target_id": "https://github.com/prometheus/prometheus",
+    "target_type": "github",
+    "source_name": "maplewood_goods",
+    "notes": "Maplewood Goods: central metrics store",
+    "active": 1
+  },
+  {
+    "target_id": "https://github.com/prometheus/alertmanager",
+    "target_type": "github",
+    "source_name": "maplewood_goods",
+    "notes": "Maplewood Goods: alert routing",
+    "active": 1
+  },
+  {
+    "target_id": "https://github.com/grafana/loki",
+    "target_type": "github",
+    "source_name": "maplewood_goods",
+    "notes": "Maplewood Goods: application log storage",
+    "active": 1
+  },
+  {
+    "target_id": "https://github.com/grafana/grafana",
+    "target_type": "github",
+    "source_name": "maplewood_goods",
+    "notes": "Maplewood Goods: operations dashboards",
+    "active": 1
+  },
+  {
+    "target_id": "https://github.com/binwiederhier/ntfy",
+    "target_type": "github",
+    "source_name": "maplewood_goods",
+    "notes": "Maplewood Goods: staff push notifications",
+    "active": 1
+  },
+  {
+    "target_id": "/home/developer/flowtrace-demos/robot-shop/cart",
+    "target_type": "local",
+    "source_name": "robot_shop",
+    "notes": "Robot Shop: shopping cart service",
+    "active": 1
+  },
+  {
+    "target_id": "/home/developer/flowtrace-demos/robot-shop/catalogue",
+    "target_type": "local",
+    "source_name": "robot_shop",
+    "notes": "Robot Shop: product catalogue service",
+    "active": 1
+  },
+  {
+    "target_id": "/home/developer/flowtrace-demos/robot-shop/dispatch",
+    "target_type": "local",
+    "source_name": "robot_shop",
+    "notes": "Robot Shop: order dispatch service",
+    "active": 1
+  },
+  {
+    "target_id": "/home/developer/flowtrace-demos/robot-shop/payment",
+    "target_type": "local",
+    "source_name": "robot_shop",
+    "notes": "Robot Shop: payment service",
+    "active": 1
+  },
+  {
+    "target_id": "/home/developer/flowtrace-demos/robot-shop/ratings",
+    "target_type": "local",
+    "source_name": "robot_shop",
+    "notes": "Robot Shop: product ratings service",
+    "active": 1
+  },
+  {
+    "target_id": "/home/developer/flowtrace-demos/robot-shop/shipping",
+    "target_type": "local",
+    "source_name": "robot_shop",
+    "notes": "Robot Shop: shipping calculator service",
+    "active": 1
+  },
+  {
+    "target_id": "/home/developer/flowtrace-demos/robot-shop/user",
+    "target_type": "local",
+    "source_name": "robot_shop",
+    "notes": "Robot Shop: user accounts service",
+    "active": 1
+  },
+  {
+    "target_id": "/home/developer/flowtrace-demos/robot-shop/web",
+    "target_type": "local",
+    "source_name": "robot_shop",
+    "notes": "Robot Shop: web front end",
+    "active": 1
+  }
+]
