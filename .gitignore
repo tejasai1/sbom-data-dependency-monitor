@@ -30,3 +30,8 @@ sbom_monitoring_db_utf8.sql
 # Scanner programs (downloaded separately from Anchore's releases)
 sbom-tools/syft/syft.exe
 sbom-tools/grype/grype.exe
+
+
+# Scanner programs on Linux
+sbom-tools/syft/syft
+sbom-tools/grype/grype
